@@ -1,0 +1,6 @@
+{
+  "name": "VTUGround - Academic Assistant & Exam Prep Engine",
+  "description": "AI-powered VTU Academic Assistant grounded in Visvesvaraya Technological University syllabus, 5-module schemes, repetitive exam questions, model solutions with marks breakdowns, and passing/distinction roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
